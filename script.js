@@ -131,6 +131,7 @@ imageinput.addEventListener("change", (event) =>{
 
 
 function applyFilters(){
+    canvasctx.clearRect(0,0,imagecanvas.width,imagecanvas.height);
     canvasctx.filter = `
         brightness(${pafilters.brightness.value}${pafilters.brightness.unit})
         contrast(${pafilters.contrast.value}${pafilters.contrast.unit})
